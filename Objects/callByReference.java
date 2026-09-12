@@ -6,12 +6,12 @@ public class callByReference {
     static class Account{
         int balance;
     }
-        static void withdraw(Account account){
+    static void withdraw(Account account){
 
-            account.balance = account.balance - 1000;
-        }
+        account.balance = account.balance - 1000;
+    }
 
-        public static void main(String[] args) {
+    public static void main(String[] args) {
         Account myAccount = new Account();
 
         myAccount.balance = 5000;
@@ -21,6 +21,6 @@ public class callByReference {
 
         System.out.println("Available : Rs. "+myAccount.balance);
 
-        }
+    }
     
 }
