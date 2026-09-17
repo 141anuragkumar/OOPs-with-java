@@ -28,5 +28,6 @@ public class statics {
         System.out.println("Name : "+s1.name+","+"Age : "+s1.age+","+"Address : "+s1.address+","+"College : "+Student.college);
         System.out.println("Name : "+s2.name+","+"Age : "+s2.age+","+"Address : "+s2.address+","+"College : "+Student.college);
     }
+    
 
 }
