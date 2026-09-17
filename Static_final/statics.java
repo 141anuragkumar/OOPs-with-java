@@ -14,7 +14,7 @@ public class statics {
             this.address = address;
 
         }
-        static{
+        static{ 
             college = "Grater noida college";
         }
 
