@@ -12,7 +12,7 @@ public class multilevel2_inherit {
         String role;
         String attendence;
         public void empName(){
-            System.out.println("Anurag kumar");
+            System.out.println("Anurag kumar"); 
         }
     }
     static class role extends employee{ //CHILD CLASS, BUT PARENT OF attendence 
