@@ -6,7 +6,7 @@ public class inherit_prop {
         void attendence(){
             System.out.println("Attendence marked");
 
-        }
+        } 
     }
 
     static class collegeStudent extends Student{ //inherit class from studetn as a parent class
