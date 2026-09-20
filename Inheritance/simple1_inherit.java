@@ -14,7 +14,7 @@ public class simple1_inherit {
 
     static class collegeStudent extends Student{ //inherit class from studetn as a parent class
         void batch(){
-            System.out.println("2027 batch");
+            System.out.println("2027 batch"); 
         }
     }
     public static void main(String[] args) {
