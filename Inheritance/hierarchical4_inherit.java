@@ -2,7 +2,7 @@ package Inheritance;
 
 public class hierarchical4_inherit {
     
-    static class dadaji{
+    static class dadaji{ 
         void mydada(){
             System.out.println("my dada ji");
         }

@@ -2,7 +2,7 @@ package Inheritance;
 // Student class
 public class inherit_prop {
     static class Student{
-        String name;
+        String name; 
         void attendence(){
             System.out.println("Attendence marked");
 

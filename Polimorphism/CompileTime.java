@@ -60,4 +60,4 @@ public class CompileTime { //it means same method name but different parameter
     // Square ke liye → calculateArea(int side) (note: int vs double se overloading kaise resolve hoti hai, dhyan se dekhna)
     // Triangle ke liye → calculateArea(double base, double height)
     
-}
+} 

@@ -7,7 +7,7 @@ import Inheritance.inherit_prop.Student;
 // 
 public class multilevel2_inherit {
     
-    static class employee{ //PARENT CLASS
+    static class employee{ //PARENT CLASS 
         String name;
         String role;
         String attendence;

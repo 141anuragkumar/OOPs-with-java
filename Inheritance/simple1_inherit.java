@@ -4,7 +4,7 @@ package Inheritance;
 // here present a parent and sinl;e child that's all
 
 public class simple1_inherit {
-    static class Student{
+    static class Student{ 
         String name;
         void attendence(){
             System.out.println("Attendence marked");
