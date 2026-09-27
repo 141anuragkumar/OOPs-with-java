@@ -40,7 +40,7 @@ public class getter_setter_studentclass {
             this.college_name = college_name;
         }
         public String getcollege_name(){
-            return college_name;
+            return college_name; 
         }
 
 
