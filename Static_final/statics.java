@@ -7,7 +7,7 @@ public class statics {
         int age;
         String address;
         static String college;
-
+ 
         Student(String name,int age,String address){
             this.name = name;
             this.age = age;

@@ -17,7 +17,7 @@ public class defaultConstr {
             // this.streame = "Computer science";
             // this.passingYear = 2027;
         }
-
+ 
         void aboutStu(){
             System.out.println("----All About "+name+"----");
         }

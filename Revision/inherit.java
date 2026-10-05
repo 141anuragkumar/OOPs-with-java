@@ -17,7 +17,7 @@ public class inherit {
     static class carType extends car{
         public void fueltype(){
             System.out.println("Fel type  : Disel");
-        }
+        } 
 
     }
     public static void main(String[] args) {

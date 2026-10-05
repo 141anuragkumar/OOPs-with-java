@@ -27,3 +27,4 @@ public class statics {
         System.out.println(s1.name+","+s1.student_id+","+s1.roll_num+","+Student.branch+","+Student.College);
     }
 }
+ 

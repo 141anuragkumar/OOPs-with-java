@@ -37,7 +37,7 @@ public class Encapsulat {
     public String getcollege(){
         return college;
     }
-
+ 
 }
     public static void main(String[] args) {
         Student st = new Student("Anurag",20,"Greater noida college");

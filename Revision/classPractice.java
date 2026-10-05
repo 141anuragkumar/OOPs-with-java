@@ -17,7 +17,7 @@ public class classPractice {
             System.out.println("Fule type  : "+fuelType);
             System.out.println("Model name : "+carModel);
         }
-
+ 
         public static void main(String[] args) {
         Car c1 = new Car();
 

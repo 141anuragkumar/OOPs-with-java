@@ -17,7 +17,7 @@ public class callbyref {
 
         withdraw(acunt);
 
-        System.out.println("Available balance : "+acunt.balance);
+         System.out.println("Available balance : "+acunt.balance);
 
     }
 }

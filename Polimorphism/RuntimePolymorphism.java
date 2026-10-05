@@ -36,7 +36,7 @@ public class RuntimePolymorphism {
         Developer(String name, double baseSalary,int projectCompleted){
             super(name,baseSalary);
             this.projectCompleted = projectCompleted;
-        }
+        } 
         @Override 
         double calculateSalary(){
             return baseSalary + projectCompleted*2000;

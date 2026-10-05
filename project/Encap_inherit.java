@@ -119,7 +119,7 @@ class StudentMember extends member{
         this.studentClass=studentClass;
     }
 
-}
+} 
 
 // child class 2
 class TeacherMember extends member{

@@ -27,7 +27,7 @@ public class paremeterizedConstr{
         public static void main(String[] args) {
 
             Student se = new Student("Anurag","7th",2366,"Computer science and engineering",2027);
-
+ 
             se.aboutStu();
             System.out.println("Name         : "+se.name);
             System.out.println("Semester     : "+se.semester);

@@ -14,7 +14,7 @@ public class callbyvalue {
         d1.Duplicate(a);
 
         System.out.println("After method  : "+a);
-
+ 
 
     }
 }

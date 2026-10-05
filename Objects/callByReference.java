@@ -21,6 +21,6 @@ public class callByReference {
 
         System.out.println("Available : Rs. "+myAccount.balance);
 
-    }
+    } 
     
 }

@@ -1,4 +1,4 @@
-package Java_Nested_classes;
+package Java_Nested_classes_8;
 
 import java.util.prefs.BackingStoreException;
 

@@ -1,6 +1,4 @@
-package Java_Nested_classes;
-
-import Java_Nested_classes.Ststic_nested_class.Student.Address;
+package Java_Nested_classes_8;
 
 public class Ststic_nested_class {
     
